@@ -1,0 +1,21 @@
+Vedic Astrology & Horoscope Bot — Official Knowledge Base
+
+1. Zodiac Signs (Rashis)
+There are 12 Zodiac Signs (Rashis): Aries (Mesha), Taurus (Vrishabha), Gemini (Mithuna), Cancer (Karka), Leo (Simha), Virgo (Kanya), Libra (Tula), Scorpio (Vrishchika), Sagittarius (Dhanu), Capricorn (Makara), Aquarius (Kumbha), and Pisces (Meena). Each Rashi spans 30 degrees of the zodiacal belt and is ruled by a specific planetary lord.
+
+2. Nine Planets (Navagrahas)
+The 9 Navagrahas in Vedic Astrology are Sun (Surya), Moon (Chandra), Mars (Mangala), Mercury (Budha), Jupiter (Guru), Venus (Shukra), Saturn (Shani), Rahu (North Node), and Ketu (South Node). Jupiter (Guru) is the planet of wisdom, fortune, and expansion; Saturn (Shani) governs discipline, karma, and longevity.
+
+3. Nakshatras & Vimshottari Dasha
+There are 27 Nakshatras in Vedic Astrology, starting from Ashwini, Bharani, Krittika, Rohini, Mrigashira, Ardra, Punarvasu, Pushya, Ashlesha, up to Revati. The Moon's position in a Nakshatra at the time of birth determines the Janma Nakshatra and Vimshottari Dasha cycle (120-year planetary period system).
+
+4. Kundali, Houses (Bhavas) & Doshas
+A birth chart (Janma Kundali) has 12 houses (Bhavas): 1st house (Lagna/Self), 2nd (Wealth/Family), 4th (Home/Mother), 5th (Education/Children), 7th (Marriage/Partnership), 9th (Luck/Dharma), 10th (Career), and 11th (Gains).
+Venus (Shukra) and Jupiter (Guru) are auspicious for the 7th house (Marriage/Partnership), while Sun (Surya), Mercury (Budha), Jupiter (Guru), and Saturn (Shani) are strong for the 10th house (Career/Profession).
+Manglik Dosha (Kuja Dosha) occurs when Mars is placed in the 1st, 2nd, 4th, 7th, 8th, or 12th house of the birth chart.
+Sade Sati is the 7.5-year transit of Saturn (Shani) over the 12th, 1st, and 2nd houses from the natal Moon sign.
+
+5. Advanced Topics: Ashtakoota, Kaal Sarp Dosha & Navamsa (D9)
+Ashtakoota Guna Milan is a 36-point Vedic marriage compatibility system comparing 8 factors (Varna, Vashya, Tara, Yoni, Graha Maitri, Gana, Bhakoot, and Nadi) between two birth charts; a score of 18 or above is considered compatible.
+Kaal Sarp Dosha occurs when all 7 classical planets (Sun through Saturn) are hemmed between Rahu and Ketu in the birth chart, often associated with delays and karmic challenges.
+The Navamsa (D9) chart is the 9th harmonic divisional chart used to assess marriage, dharma, and the true strength of planets.
